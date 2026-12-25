@@ -1,50 +1,54 @@
-<!doctype html><html lang="ko"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>이지인슈어비드 소개</title>
-<style>
-body{margin:0;font-family:-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;background:#f4f6f5;color:#1d2b25;line-height:1.65}
-header{background:#0f6b4f;color:#fff;padding:48px 20px 40px;text-align:center}
-header h1{margin:0 0 10px;font-size:30px} header p{margin:0;opacity:.9}
-main{max-width:960px;margin:0 auto;padding:16px}
-section{background:#fff;border-radius:14px;padding:20px 22px;margin:16px 0;box-shadow:0 1px 3px rgba(0,0,0,.06)}
-h2{color:#0f6b4f;font-size:21px;margin:0 0 10px}
-figure{margin:14px 0 0} img{width:100%;border:1px solid #e3e8e6;border-radius:10px}
-figcaption{font-size:14px;color:#5b6b64;margin-top:6px}
-footer{text-align:center;color:#7a8a83;font-size:13px;padding:24px}
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>이지인슈어비드 화면별 소개</title><style>
+body{margin:0;font-family:-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;background:#f4f6f5;color:#1d2b25;line-height:1.6}
+header{background:linear-gradient(135deg,#0f6b4f,#14845f);color:#fff;padding:44px 20px 36px;text-align:center}
+header h1{margin:0 0 8px;font-size:30px} header p{margin:0;opacity:.92}
+nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:14px;background:#fff;position:sticky;top:0;z-index:5;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+nav a{font-size:13px;color:#0f6b4f;text-decoration:none;background:#e8f3ef;padding:5px 10px;border-radius:20px}
+main{max-width:1040px;margin:0 auto;padding:12px 16px}
+h2{color:#0f6b4f;margin:34px 4px 8px;font-size:22px;border-left:5px solid #0f6b4f;padding-left:10px}
+.card{background:#fff;border-radius:14px;padding:18px 20px;margin:14px 0;box-shadow:0 1px 3px rgba(0,0,0,.06);break-inside:avoid}
+.head{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.head h3{margin:0;font-size:19px}
+.no{background:#0f6b4f;color:#fff;font-weight:700;font-size:13px;border-radius:8px;padding:3px 8px}
+.tag{font-size:12px;border-radius:20px;padding:2px 9px;font-weight:600}
+.tag.ok{background:#dff5e9;color:#127a46}.tag.part{background:#e6eefc;color:#2456b5}.tag.demo{background:#fff1d6;color:#a8670a}
+.lead{color:#3d4f47;margin:8px 0 12px}
+.body{display:grid;grid-template-columns:1.6fr 1fr;gap:18px;align-items:start}
+@media(max-width:760px){.body{grid-template-columns:1fr}}
+figure{margin:0} img{width:100%;border:1px solid #e3e8e6;border-radius:10px;max-height:900px;object-fit:cover;object-position:top}
+.feat ul{padding-left:18px;margin:6px 0} .feat li{margin:4px 0}
+.tip{background:#fff8e8;border-radius:8px;padding:8px 10px;font-size:14px;color:#7a5306}
+.intro h3,.card>h3{color:#0f6b4f;margin:10px 0 4px}
+footer{text-align:center;color:#7a8a83;font-size:13px;padding:26px}
+@media print{nav{display:none}.card{box-shadow:none;border:1px solid #e3e8e6}}
 </style></head><body>
-<header><h1>이지인슈어비드 (Easy Insure Bid)</h1>
-<p>보험증권 하나만 올리면 자료 수집 → 질문서 → 가액평가 → 보험사 비교 → 제출서류까지 자동으로</p></header>
-<main><section><h2>1. 어떤 문제를 푸나</h2>
-<p>기업보험·아파트 단체보험 갱신은 지금도 대부분 수작업입니다.</p>
-<ul>
-<li>질문서를 보내고, 답을 기다리고, 빈칸을 다시 묻는다</li>
-<li>건축물대장·승강기·소방·기업공시 자료를 사이트마다 돌며 찾는다</li>
-<li>가입금액이 낡아 <b>일부보험</b>(사고 시 비례보상) 상태인 경우가 많다</li>
-<li>보험사마다 따로 견적을 받아 엑셀로 비교한다</li>
-<li>질문서·의견서·취급자지정서를 매번 새로 만든다</li>
-</ul>
-<p>한 건에 며칠씩 걸리는 일을 <b>증권 한 장 올리면 몇 분</b>으로 줄이는 것이 목표입니다.</p></section><section><h2>2. 로그인 / 대시보드</h2><figure><img loading="lazy" src="img/02_login.png" alt="회원가입·로그인 (Supabase)"><figcaption>회원가입·로그인 (Supabase)</figcaption></figure></section><section><figure><img loading="lazy" src="img/03_dashboard.png" alt="대시보드: 비딩 현황과 최근 내역. ※ 숫자·회사명은 예시 데이터"><figcaption>대시보드: 비딩 현황과 최근 내역. ※ 숫자·회사명은 예시 데이터</figcaption></figure></section><section><h2>3. 비딩 흐름 ① 증권 업로드</h2><figure><img loading="lazy" src="img/04_upload.png" alt="증권 PDF 여러 개를 한 번에 올리면 AI가 종류를 자동 분류. 파일은 분석 후 바로 삭제"><figcaption>증권 PDF 여러 개를 한 번에 올리면 AI가 종류를 자동 분류. 파일은 분석 후 바로 삭제</figcaption></figure></section><section><h2>② AI 증권 분석</h2><figure><img loading="lazy" src="img/05_parse.png" alt="AI가 읽어 낸 회사명·기간·가입금액·목적물을 확인하고 수정"><figcaption>AI가 읽어 낸 회사명·기간·가입금액·목적물을 확인하고 수정</figcaption></figure></section><section><h2>③ 공공데이터 자동 조회</h2><figure><img loading="lazy" src="img/06_public.png" alt="건축물대장·K-apt·소방·DART·특건자료(UCIS)를 한 번에 조회"><figcaption>건축물대장·K-apt·소방·DART·특건자료(UCIS)를 한 번에 조회</figcaption></figure></section><section><h2>④ 화재보험협회 특건자료</h2><figure><img loading="lazy" src="img/07_ucis.png" alt="BRIDGE 시스템에서 특건자료를 자동으로 가져오고 AI가 요약 (화면은 예시)"><figcaption>BRIDGE 시스템에서 특건자료를 자동으로 가져오고 AI가 요약 (화면은 예시)</figcaption></figure></section><section><h2>⑤ 질문서 자동완성</h2><figure><img loading="lazy" src="img/08_question.png" alt="공공데이터로 질문서 대부분이 채워짐. 사고이력만 확인 (예시 아파트로 촬영)"><figcaption>공공데이터로 질문서 대부분이 채워짐. 사고이력만 확인 (예시 아파트로 촬영)</figcaption></figure></section><section><h2>⑥ 재조달가액 추천</h2><figure><img loading="lazy" src="img/09_valuation.png" alt="건설공사비지수·소비자물가지수로 현재가치를 다시 계산해 일부보험을 막음"><figcaption>건설공사비지수·소비자물가지수로 현재가치를 다시 계산해 일부보험을 막음</figcaption></figure></section><section><h2>⑦ 견적 방식 선택</h2><figure><img loading="lazy" src="img/10_case.png" alt="현재 가입금액(Case 1)과 재조달가액(Case 2) 중 선택하거나 둘 다 견적"><figcaption>현재 가입금액(Case 1)과 재조달가액(Case 2) 중 선택하거나 둘 다 견적</figcaption></figure></section><section><h2>⑧ 실시간 비딩</h2><figure><img loading="lazy" src="img/11_live.png" alt="여러 보험사 동시 견적 화면. ※ 현재는 예시 데이터로 동작하는 데모"><figcaption>여러 보험사 동시 견적 화면. ※ 현재는 예시 데이터로 동작하는 데모</figcaption></figure></section><section><h2>⑨ 결과 비교 + 서류 패키지</h2><figure><img loading="lazy" src="img/12_result.png" alt="보험사별 보험료 비교, AI 추천, 제출 서류를 ZIP 하나로. ※ 보험료는 예시"><figcaption>보험사별 보험료 비교, AI 추천, 제출 서류를 ZIP 하나로. ※ 보험료는 예시</figcaption></figure></section><section><h2>⑩ 의무보험 제출 양식</h2><figure><img loading="lazy" src="img/13_forms.png" alt="승강기·놀이시설·가스 배상책임 의무보험 양식 자동 작성"><figcaption>승강기·놀이시설·가스 배상책임 의무보험 양식 자동 작성</figcaption></figure></section><section><h2>4. 기업보험 전문가 도구</h2>
-<ul>
-<li><b>서베이 리포트</b>: 현장 위험조사 보고서를 질문서 답으로 채워 PDF/Word 출력</li>
-<li><b>보험가액 평가</b>: 면적 단가·취득금액 물가 평가, 고정자산 엑셀 업로드, 재고·기업휴지까지 엑셀 보고서</li>
-<li><b>사이버보험 담보설계</b>: 회사명만 넣으면 DART + 홈페이지 보안 점검(HTTPS·SPF·DMARC)으로 초안, 권장 한도·과징금 노출 계산 후 Word 리포트</li>
-</ul><figure><img loading="lazy" src="img/14_lines.png" alt="재산종합·배상책임·사이버·근재 다종목 질문서·제안 관리. 고객은 로그인 없이 링크로 질문서 작성"><figcaption>재산종합·배상책임·사이버·근재 다종목 질문서·제안 관리. 고객은 로그인 없이 링크로 질문서 작성</figcaption></figure></section><section><h2>5. 관리자 / 영업 도구</h2>
-<ul>
-<li>전국 아파트 단지를 지역·세대수로 걸러 <b>영업 타겟 리스트</b> 생성</li>
-<li>단지별 <b>견적 제안 브로셔·질문서·건축물대장</b> 자동 생성, 여러 단지 일괄 처리(ZIP)</li>
-<li>관리사무소에 제안 <b>이메일 일괄 발송</b></li>
-</ul>
-<p>제품 자체가 영업 자동화 도구라, 한 사람이 수백 개 단지에 맞춤 제안을 보낼 수 있습니다.</p><figure><img loading="lazy" src="img/15_admin.png" alt="관리자 대시보드 (숫자는 예시)"><figcaption>관리자 대시보드 (숫자는 예시)</figcaption></figure></section><section><figure><img loading="lazy" src="img/17_insurers.png" alt="보험사 계정 관리"><figcaption>보험사 계정 관리</figcaption></figure></section><section><figure><img loading="lazy" src="img/18_history.png" alt="비딩 내역"><figcaption>비딩 내역</figcaption></figure></section><section><h2>6. 현재 상태 (솔직하게)</h2>
-<p><b>동작하는 것</b>: 로그인, 증권 AI 분석, 건축물대장 API·세움터 PDF 자동 수집, 아파트 질문서, 가액평가, 다종목 질문서, 서베이 리포트, 사이버 담보설계, 문서 생성, 영업 타겟·브로셔·메일 도구</p>
-<p><b>아직 데모인 것</b>: 보험사 <b>실시간 동시 견적</b>(보험사 연동·제휴 필요), 대시보드 통계와 예시 회사명·보험료</p></section><section><h2>7. 함께 할 일</h2>
-<p><b>개발</b></p>
-<ul><li>보험사 견적 연동 방식 결정 (제휴 API / 메일 견적 수집 / RPA)</li>
-<li>데모 화면을 실제 데이터로 연결, 배포·테스트 정리</li>
+<header><h1>이지인슈어비드 (Easy Insure Bid)</h1><p>화면별 기능 소개 · 증권 한 장으로 시작하는 보험 비딩 자동화</p></header>
+<nav><a href="#g0">A. 시작하기</a><a href="#g1">B. 아파트·기업 비딩 흐름 (핵심)</a><a href="#g2">C. 기업보험 전문가 도구</a><a href="#g3">D. 관리자</a><a href="#next">E. 현재 상태와 함께 할 일</a></nav><main><section class="card intro">
+<h3>한 줄 소개</h3><p>기업·아파트 보험 갱신을 <b>증권 한 장 업로드</b>로 시작해 자료 수집 → 질문서 → 가액평가 → 보험사 비교 → 제출서류까지 자동으로 처리하는 보험 비딩 플랫폼입니다.</p>
+<h3>왜 필요한가</h3><ul>
+<li>질문서 왕복, 사이트별 자료 수집, 엑셀 비교, 서류 작성이 아직 수작업</li>
+<li>가입금액이 낡아 사고 시 비례보상되는 <b>일부보험</b>이 흔함</li>
+<li>한 건에 며칠 걸리는 일을 몇 분으로 줄이는 것이 목표</li></ul>
+<h3>화면 표시</h3><p><span class="tag ok">동작</span> 실제로 동작 &nbsp; <span class="tag part">일부 동작</span> 화면·기본 기능 있음 &nbsp; <span class="tag demo">데모(예시 데이터)</span> 화면만 있고 숫자는 예시</p>
+</section><h2 id="g0">A. 시작하기</h2><section class="card"><div class="head"><span class="no">01</span><h3>회원가입</h3><span class="tag ok">동작</span></div><p class="lead">보험 실무자(대리점·설계사·기업 담당자)가 가입하는 화면입니다.</p><div class="body"><figure><img loading="lazy" src="img/24_register.png" alt="회원가입"></figure><div class="feat"><b>주요 기능</b><ul><li>3단계 가입: 기본정보 → 약관동의 → BOR(취급자지정) 서명</li><li>가입 단계에서 BOR 전자서명을 받아 이후 견적 대행 근거를 확보</li><li>Supabase 계정으로 관리</li></ul></div></div></section><section class="card"><div class="head"><span class="no">02</span><h3>로그인</h3><span class="tag ok">동작</span></div><p class="lead">이메일/비밀번호로 로그인합니다.</p><div class="body"><figure><img loading="lazy" src="img/02_login.png" alt="로그인"></figure><div class="feat"><b>주요 기능</b><ul><li>비밀번호 표시·재설정 링크</li><li>로그인 후 대시보드로 이동</li></ul></div></div></section><section class="card"><div class="head"><span class="no">03</span><h3>대시보드</h3><span class="tag demo">데모(예시 데이터)</span></div><p class="lead">내 비딩 현황을 한눈에 보는 첫 화면입니다.</p><div class="body"><figure><img loading="lazy" src="img/03_dashboard.png" alt="대시보드"></figure><div class="feat"><b>주요 기능</b><ul><li>전체·완료·진행중 건수, 절감 보험료 통계</li><li>‘보험증권 하나만 올리면 끝’ 빠른 시작</li><li>최근 비딩 내역과 추천 보험사·최저 보험료</li></ul><p class="tip">💡 통계와 회사명은 아직 예시 값입니다.</p></div></div></section><h2 id="g1">B. 아파트·기업 비딩 흐름 (핵심)</h2><section class="card"><div class="head"><span class="no">04</span><h3>① 증권 업로드</h3><span class="tag ok">동작</span></div><p class="lead">가입 중인 보험증권 PDF를 올리는 비딩의 시작점입니다.</p><div class="body"><figure><img loading="lazy" src="img/04_upload.png" alt="① 증권 업로드"></figure><div class="feat"><b>주요 기능</b><ul><li>여러 증권을 한 번에 업로드(드래그 가능)</li><li>AI가 증권마다 종류를 자동 분류: 아파트종합, 승강기·가스·어린이놀이시설 배상 등</li><li>메인 증권을 골라 상품에 맞는 다음 단계로 안내</li><li>업로드 파일은 분석 후 즉시 삭제(저장 안 함)</li></ul></div></div></section><section class="card"><div class="head"><span class="no">05</span><h3>② AI 증권 분석 결과</h3><span class="tag ok">동작</span></div><p class="lead">AI가 증권에서 읽어 낸 정보를 확인하고 고치는 화면입니다.</p><div class="body"><figure><img loading="lazy" src="img/05_parse.png" alt="② AI 증권 분석 결과"></figure><div class="feat"><b>주요 기능</b><ul><li>회사명·보험기간·소재지·목적물별 가입금액·배상한도 추출</li><li>틀린 항목은 클릭해서 바로 수정</li></ul></div></div></section><section class="card"><div class="head"><span class="no">06</span><h3>③ 공공데이터 자동 조회</h3><span class="tag part">일부 동작</span></div><p class="lead">증권 주소·회사명으로 공공 자료를 자동으로 모읍니다.</p><div class="body"><figure><img loading="lazy" src="img/06_public.png" alt="③ 공공데이터 자동 조회"></figure><div class="feat"><b>주요 기능</b><ul><li>국토부 건축물대장(구조·면적·용도·사용승인일), 세움터 건축물대장 PDF 자동 수집</li><li>K-apt(세대수·승강기·주차·난방), 승강기·놀이시설 현황</li><li>소방시설, 금감원 DART(공시·재무·임원), 공정위(리콜·제조물책임)</li><li>결과는 질문서·보고서에 자동 반영</li></ul><p class="tip">💡 건축물대장 연동은 완료, 일부 출처는 연동 진행 중입니다.</p></div></div></section><section class="card"><div class="head"><span class="no">07</span><h3>④ 특건자료(UCIS) 조회</h3><span class="tag demo">데모(예시 데이터)</span></div><p class="lead">화재보험협회 BRIDGE 시스템의 특건자료를 가져와 AI가 요약합니다.</p><div class="body"><figure><img loading="lazy" src="img/07_ucis.png" alt="④ 특건자료(UCIS) 조회"></figure><div class="feat"><b>주요 기능</b><ul><li>MPL·EML·화재등급·특이사항 수집</li><li>AI 요약을 서류 패키지에 자동 포함</li></ul><p class="tip">💡 현재 화면은 시연용입니다.</p></div></div></section><section class="card"><div class="head"><span class="no">08</span><h3>⑤ 통합 질문서 (자동완성)</h3><span class="tag ok">동작</span></div><p class="lead">증권과 공공데이터로 질문서 대부분이 미리 채워집니다.</p><div class="body"><figure><img loading="lazy" src="img/08_question.png" alt="⑤ 통합 질문서 (자동완성)"></figure><div class="feat"><b>주요 기능</b><ul><li>기본정보·건물·목적물·배상한도 자동 입력</li><li>의무보험(승강기·놀이시설·가스) 가입 여부 자동 확인</li><li>보험종목별 사고이력만 사람이 입력</li><li>갱신 시 기간·가입금액·한도 변경 입력</li></ul><p class="tip">💡 사진은 가상의 ‘예시마을아파트’로 촬영</p></div></div></section><section class="card"><div class="head"><span class="no">09</span><h3>⑥ 재조달가액 추천</h3><span class="tag ok">동작</span></div><p class="lead">현재 가입금액이 충분한지 다시 계산해 일부보험을 막습니다.</p><div class="body"><figure><img loading="lazy" src="img/09_valuation.png" alt="⑥ 재조달가액 추천"></figure><div class="feat"><b>주요 기능</b><ul><li>건물은 건설공사비지수, 집기·동산은 소비자물가지수로 시점 수정</li><li>목적물별 추천 가입금액 표시</li><li>실무자 판단으로 ±10% 추가 조정</li><li>기존 금액 유지 / 추천 금액 적용 중 선택</li></ul></div></div></section><section class="card"><div class="head"><span class="no">10</span><h3>⑦ 견적 방식 선택</h3><span class="tag demo">데모(예시 데이터)</span></div><p class="lead">어떤 금액 기준으로 견적을 받을지 고릅니다.</p><div class="body"><figure><img loading="lazy" src="img/10_case.png" alt="⑦ 견적 방식 선택"></figure><div class="feat"><b>주요 기능</b><ul><li>Case 1: 현재 가입금액</li><li>Case 2: 재조달가액(완전보장)</li><li>두 케이스 동시 견적 + AI 비교</li></ul></div></div></section><section class="card"><div class="head"><span class="no">11</span><h3>⑧ 실시간 비딩</h3><span class="tag demo">데모(예시 데이터)</span></div><p class="lead">여러 보험사에 동시에 견적을 요청하는 화면입니다.</p><div class="body"><figure><img loading="lazy" src="img/11_live.png" alt="⑧ 실시간 비딩"></figure><div class="feat"><b>주요 기능</b><ul><li>보험사별 진행 상태 카드</li><li>완료 후 AI 비교 분석</li></ul><p class="tip">💡 보험사 연동 전이라 예시 데이터로 동작합니다. 가장 큰 개발 과제입니다.</p></div></div></section><section class="card"><div class="head"><span class="no">12</span><h3>⑨ 비딩 결과 + 서류 패키지</h3><span class="tag demo">데모(예시 데이터)</span></div><p class="lead">보험사별 보험료를 비교하고 제출 서류를 한 번에 받습니다.</p><div class="body"><figure><img loading="lazy" src="img/12_result.png" alt="⑨ 비딩 결과 + 서류 패키지"></figure><div class="feat"><b>주요 기능</b><ul><li>Case 1·2 보험사별 보험료 비교, 최저가 표시</li><li>AI 추천: 일부보험 상태면 비례보상 위험과 추가 보험료 설명</li><li>서류 ZIP: 취급자지정서, 질문서, 가액평가서, AI 언더라이팅 의견, 특건자료, 증권 분석, 공공데이터</li></ul><p class="tip">💡 보험료는 예시입니다.</p></div></div></section><section class="card"><div class="head"><span class="no">13</span><h3>⑩ 의무보험 제출 양식</h3><span class="tag ok">동작</span></div><p class="lead">가입한 의무보험의 보험사 제출 양식을 자동으로 만듭니다.</p><div class="body"><figure><img loading="lazy" src="img/13_forms.png" alt="⑩ 의무보험 제출 양식"></figure><div class="feat"><b>주요 기능</b><ul><li>승강기·어린이놀이시설·가스사고 배상책임</li><li>법정 최소 보상한도(2025.5 상향 기준) 반영</li><li>승강기 현황 자동 조회</li></ul></div></div></section><h2 id="g2">C. 기업보험 전문가 도구</h2><section class="card"><div class="head"><span class="no">14</span><h3>다종목 질문서·제안 관리</h3><span class="tag ok">동작</span></div><p class="lead">기업 고객별로 보험 건을 만들고 관리하는 목록입니다.</p><div class="body"><figure><img loading="lazy" src="img/14_lines.png" alt="다종목 질문서·제안 관리"></figure><div class="feat"><b>주요 기능</b><ul><li>재산종합·배상책임·사이버·근재 4개 종목</li><li>고객(회사)명·담당자 입력으로 새 건 생성</li><li>빈 질문서 Word 바로 받기</li></ul></div></div></section><section class="card"><div class="head"><span class="no">15</span><h3>보험 건 상세</h3><span class="tag ok">동작</span></div><p class="lead">한 고객의 질문서 답변·견적·진행 상황을 관리합니다.</p><div class="body"><figure><img loading="lazy" src="img/19_case.png" alt="보험 건 상세"></figure><div class="feat"><b>주요 기능</b><ul><li>질문서 / 견적 / 진행 탭</li><li>질문서·제안서·가입안내문 Word 생성</li><li>서베이 리포트·가액평가로 이동</li><li>고객용 질문서 링크 복사</li></ul></div></div></section><section class="card"><div class="head"><span class="no">16</span><h3>고객용 질문서 (로그인 없이 링크로)</h3><span class="tag ok">동작</span></div><p class="lead">고객이 링크만 받아 휴대폰·PC에서 직접 작성합니다.</p><div class="body"><figure><img loading="lazy" src="img/23_customer.png" alt="고객용 질문서 (로그인 없이 링크로)"></figure><div class="feat"><b>주요 기능</b><ul><li>입력 3초 후 자동 임시저장, 닫아도 이어서 작성</li><li>필수 항목 미입력 개수 표시</li><li>개인정보 동의 + 전자서명 후 제출</li><li>제출 내용은 담당자 화면에 바로 반영</li></ul></div></div></section><section class="card"><div class="head"><span class="no">17</span><h3>서베이 리포트 (현장 위험조사)</h3><span class="tag ok">동작</span></div><p class="lead">보험사에 내는 현장 위험조사 보고서를 작성합니다.</p><div class="body"><figure><img loading="lazy" src="img/20_survey.png" alt="서베이 리포트 (현장 위험조사)"></figure><div class="feat"><b>주요 기능</b><ul><li>질문서 답변으로 빈칸 자동 채우기</li><li>입력 즉시 자동 저장, 비운 항목은 보고서에서 제외</li><li>최종 보고서 양식 PDF/Word 출력</li></ul></div></div></section><section class="card"><div class="head"><span class="no">18</span><h3>보험가액 평가 (재조달가액·시가)</h3><span class="tag ok">동작</span></div><p class="lead">기업 건물·설비·재고의 보험가액을 평가합니다.</p><div class="body"><figure><img loading="lazy" src="img/21_lvaluation.png" alt="보험가액 평가 (재조달가액·시가)"></figure><div class="feat"><b>주요 기능</b><ul><li>건물: 면적 단가 평가 / 취득금액 물가 평가</li><li>고객 고정자산 엑셀 업로드 → 자동 인식, 업종별 경년감가</li><li>재고자산·기업휴지 산정</li><li>엑셀 보고서 출력, 서베이 리포트 가입금액 표에 반영</li></ul></div></div></section><section class="card"><div class="head"><span class="no">19</span><h3>사이버보험 담보설계</h3><span class="tag ok">동작</span></div><p class="lead">회사 정보로 사이버보험 담보와 한도를 설계합니다.</p><div class="body"><figure><img loading="lazy" src="img/22_cyber.png" alt="사이버보험 담보설계"></figure><div class="feat"><b>주요 기능</b><ul><li>회사명으로 자동 채우기: DART(매출·업종) + 홈페이지 보안 점검(HTTPS·SPF·DMARC)</li><li>업종·개인정보 보유량 등으로 권장 총 보상한도 계산</li><li>담보 우선순위(필수/권장/선택), 특약, 보안의무·인수 포인트</li><li>담보설계 리포트 Word 출력</li></ul></div></div></section><h2 id="g3">D. 관리자</h2><section class="card"><div class="head"><span class="no">20</span><h3>관리자 대시보드</h3><span class="tag demo">데모(예시 데이터)</span></div><p class="lead">운영자가 전체 서비스를 모니터링합니다.</p><div class="body"><figure><img loading="lazy" src="img/15_admin.png" alt="관리자 대시보드"></figure><div class="feat"><b>주요 기능</b><ul><li>오늘 비딩·회원·진행·완료 통계</li><li>보험사별 RPA(자동접속) 상태</li><li>전체 비딩 현황</li></ul><p class="tip">💡 숫자는 예시입니다.</p></div></div></section><section class="card"><div class="head"><span class="no">21</span><h3>보험사 계정 관리</h3><span class="tag part">일부 동작</span></div><p class="lead">보험사 접속 계정과 정보를 관리합니다.</p><div class="body"><figure><img loading="lazy" src="img/17_insurers.png" alt="보험사 계정 관리"></figure><div class="feat"><b>주요 기능</b><ul><li>보험사별 계정·상태 관리</li></ul></div></div></section><section class="card"><div class="head"><span class="no">22</span><h3>시스템 설정</h3><span class="tag part">일부 동작</span></div><p class="lead">서비스 운영 설정 화면입니다.</p><div class="body"><figure><img loading="lazy" src="img/27_settings.png" alt="시스템 설정"></figure><div class="feat"><b>주요 기능</b><ul><li>운영 설정 관리</li></ul></div></div></section><section class="card"><div class="head"><span class="no">23</span><h3>비딩 내역 / 마이페이지</h3><span class="tag part">일부 동작</span></div><p class="lead">내 비딩 기록과 계정 정보를 봅니다.</p><div class="body"><figure><img loading="lazy" src="img/18_history.png" alt="비딩 내역 / 마이페이지"></figure><div class="feat"><b>주요 기능</b><ul><li>지난 비딩 목록과 결과</li><li>마이페이지에서 계정·BOR 관리</li></ul></div></div></section><section class="card"><div class="head"><span class="no">24</span><h3>영업·마케팅 도구 (화면 사진 없음)</h3><span class="tag part">동작</span></div>
+<p class="lead">관리자용 영업 자동화 화면입니다. 서버 연결 설정 때문에 이번 촬영에서는 빈 화면으로 나와 글로만 소개합니다.</p>
+<ul><li>전국 아파트 단지를 지역·세대수로 걸러 영업 타겟 리스트 생성</li>
+<li>단지별 맞춤 견적 제안 브로셔·질문서·건축물대장·언더라이팅 리포트·취급자지정요청서 자동 생성</li>
+<li>여러 단지 일괄 처리, ZIP 다운로드, 실패 단지 재시도</li>
+<li>관리사무소에 제안 이메일 일괄 발송</li>
+<li>아파트 종합보험, 의료기기·요양시설 배상책임 타겟팅</li></ul></section><h2 id="next">E. 현재 상태와 함께 할 일</h2>
+<section class="card"><h3>현재 상태</h3>
+<p><b>동작</b>: 가입/로그인, 증권 AI 분석, 건축물대장 연동, 질문서 자동완성, 재조달가액, 의무보험 양식, 다종목 질문서, 고객용 링크 질문서, 서베이 리포트, 기업 가액평가, 사이버 담보설계, 각종 Word/PDF/엑셀 생성, 영업 타겟·브로셔·메일</p>
+<p><b>남은 핵심</b>: 보험사 <b>실시간 견적 연동</b>(지금은 예시 데이터), 대시보드 통계 실데이터화, 운영 배포</p></section>
+<section class="card"><h3>함께 할 일</h3><b>개발</b><ul>
+<li>보험사 견적 연동 방식 결정: 제휴 API / 담당자 메일 견적 수집 / RPA</li>
+<li>데모 화면을 실데이터로 연결, 배포·테스트 정리</li>
 <li>공장·병원·요양시설 등 업종 확장</li></ul>
-<p><b>마케팅·영업</b></p>
-<ul><li>첫 타겟: 아파트 관리사무소·입주자대표회의 (갱신 시즌 제안 메일)</li>
-<li>보험대리점·설계사용 SaaS 모델 검토</li>
-<li>무료 "일부보험 진단 리포트"로 고객 유입</li>
+<b>마케팅·영업</b><ul>
+<li>첫 타겟: 아파트 관리사무소·입주자대표회의 (갱신 시즌 제안 메일)</li>
+<li>보험대리점·설계사용 SaaS로 판매 검토</li>
+<li>무료 ‘일부보험 진단 리포트’로 고객 유입</li>
 <li>수익 모델: 중개 수수료 / 대리점 월 구독 / 리포트 건별 과금</li></ul>
-<p><b>기술</b>: Next.js 14 · TypeScript · Tailwind · Supabase · Claude API · Playwright(RPA) · docx/PDF/엑셀 생성 · Resend</p></section></main>
-<footer>화면은 개발 서버에서 예시 데이터로 촬영 · 문의: 진우</footer></body></html>
+<b>기술</b><p>Next.js 14 · TypeScript · Tailwind · Supabase · Claude API · Playwright(RPA) · docx/PDF/엑셀 생성 · Resend(메일)</p></section></main>
+<footer>화면은 개발 서버에서 예시 데이터로 촬영했습니다 · 문의: 진우</footer></body></html>
